@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>Array Iteration and Regex</p>
+        
+        <script>
+            const number = [0,3123,234,14,154125,245135,15145,123,2,4,1513]
+                function myFunction(value, index, array){
+                    console.log(value)
+                }
+                number.forEach(myFunction)
+
+                //hitungtotal
+                let jumTotal = 0;
+                number.forEach((angka) =>{
+                   jumTotal += angka 
+                })
+                console.log(jumTotal)
+
+                //map
+                let newNumber = number.map((angka) =>{
+                    return angka * 2
+                })
+                console.log(newNumber)
+
+                //filter
+                newNumber1 = number.filter((angka)=>{
+                    return angka > 50
+                }).sort((a,b)=>{
+                    return a-b
+                })
+                console.log(newNumber1)
+
+                //every & some
+                everyNumber = number.every((angka)=>{
+                    return angka > 50
+                })
+                console.log(everyNumber)
+
+                someNumber = number.some((angka)=>{
+                    return angka > 50
+                })
+                console.log(someNumber)
+
+                //indexOf
+                let funiture = ["Karpet", "Meja", "Kursi", "Kaca"]
+                let posisi = funiture.indexOf("Kursi")
+                let posisi1 = funiture.indexOf("Batu")
+                console.log(posisi)
+                console.log(posisi1)
+
+                //find
+                cariFuniture = funiture.find((item)=>{
+                    return item.includes('r')
+                })
+
+                console.log(cariFuniture)
+            
+            
+        </script>
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>Document Object Model</p>
+        <p id="id">Finding Element HTML by Id</p>
+        <p>This exmaple demonstrate the <b>get Element by Id</b> method</p>
+        <p id="demo"></p>
+
+        <h2>Learning JavaScript</h2>
+        <p>Document Object Model</p>
+        <p >Finding Element HTML by Class</p>
+        <p class="class">Hello World</p>
+        <p class="class">This exmaple demonstrate the <b>get Element by ClassName</b> method</p>
+        <p id="demo1"></p>
+        
+        <h2>Learning JavaScript</h2>
+        <p>Document Object Model</p>
+        <p >Finding Element HTML by tagName</p>
+        <p>Hello World</p>
+        <p>This exmaple demonstrate the <b>get Element by TagName</b> method</p>
+        <p id="demo2"></p>
+
+        <h2>Learning JavaScript</h2>
+        <p class="test">Document Object Model</p>
+        <p class="test">Finding Element HTML by tagName</p>
+        <p class="test">Hello World</p>
+        <p>This exmaple demonstrate the <b>get Element by Querry Selector All</b> method</p>
+        <p id="demo3"></p>
+
+        <script>
+            // By Id
+            const element = document.getElementById('id');
+            document.getElementById('demo').innerHTML = 'the text form the intro paragraph is: ' + element.innerHTML
+
+            //By Class Name
+            const element1 = document.getElementsByClassName('class')
+            document.getElementById('demo1').innerHTML = 'This paragraph (index 0) with class = "class" is:' + element1[0].innerHTML
+
+            //By Tag
+            const element2 = document.getElementsByTagName('h2')
+            document.getElementById('demo2').innerHTML = 'this paragraph (index 0) with TagName = "h2" is : ' + element2[0].innerHTML
+
+            //By Querry Selector All
+            const element3 = document.querySelectorAll('p.test')
+            document.getElementById('demo3').innerHTML = ' this paragram (index 1) with query selector All = "p.test" : ' + element3[1].innerHTML
+
+            
+        </script>
+    </body>
+</html>

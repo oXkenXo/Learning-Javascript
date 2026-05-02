@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>Functional Programming & Destructive Assignment</p>
+
+        <script>
+            const students = [
+                { name: 'John', age: 15 },
+                { name: 'Ismail', age: 10 },
+                { name: 'Juan', age: 12 },
+                { name: 'Anjas', age: 16 },
+                { name: 'Doddy', age: 9 },
+            ];
+            
+            //filter
+            const output = students.filter(students => students.age >= 12)
+            console.log(output)
+            
+            //map
+            const output1 = students.map((students) => `${students.name} berusia ${students.age}`)
+            console.log(output1)
+
+            //reduce
+            const sumAges = students.reduce((prev,curr)=> prev + curr.age,0)
+            const avarage = sumAges / students.length
+            console.log(avarage)
+
+            //curried
+            const multiply = (a) => (b) => a * b
+            console.log(multiply(3)(2))
+            
+            //contoh lain
+            const generateUrl = (protocol) => (hostname) => (page) => `${protocol}${hostname}${page}`
+            const httpMyskill = generateUrl('http://')('MySkill.id')
+            const loginMyskill = httpMyskill('/login')
+            const courseMySkill = httpMyskill('/Course1')
+
+            //Destrukturing Assignment
+            
+            //array
+            const array4 = ["Pemancing", "Penyelam"]
+            const [first,second] = array4
+            console.log(first)
+
+            //object
+            const {carName, model, km} ={
+                carName: "Porche",
+                model: "911",
+                km: "1999999/kmh"
+                
+            }
+            console.log(carName,model,km)
+
+
+            
+
+        
+
+
+
+        </script>
+    </body>
+</html>

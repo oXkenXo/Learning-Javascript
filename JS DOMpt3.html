@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #myP{
+                background-color: aqua;
+                color: black;
+                padding: 10px;
+            }
+            .testing{
+                background-color: yellow;
+                color: red;
+                
+            }
+        </style>
+    </head>
+    <body>
+        <p id="myP">Click the Button to give me a red background color</p>
+        <p id="demo"></p>
+
+        <button onclick="myFunction()">Try It!</button>
+        <button onclick="myFunction1()">Try It!</button>
+        <button onclick="myFunction2()">Try It!</button>
+        
+        <h2>JavaScript Event Listener</h2>
+        <p>Example use addEventListener() method to execute a function when a user click a button</p>
+        <button id="myBtn">Try IT!</button>
+
+        <h2>addEventListener()</h2>
+        <p>AddEventListener() method on the windows object (resize)</p>
+        <p id="demo1"></p>
+
+        <p>pass Parameter values when using the addEventListener() method.</p>
+        <button id="myBtn2">Try IT</button>
+        <p id="demo2"></p>
+
+        <script>
+            function myFunction(){
+                document.getElementById('myP').style.backgroundColor ='red'
+            }
+            function myFunction1(){
+                document.getElementById('myP').style.backgroundColor ='white'
+            }
+            function myFunction2(){
+                var x = document.getElementsByTagName('style')[0]  
+                document.getElementById("demo").innerHTML = x.innerHTML  
+            }
+            function btnFunction(){
+                this.style.backgroundColor ='red'
+            }
+             function btnFunctionNormal(){
+                this.style.backgroundColor =''
+            }
+            function btnClick(){
+                alert("WindahBatubara")
+            }
+            //lebih simpelnya
+            var xyz = document.getElementById("myBtn")
+            xyz.addEventListener('mouseenter',btnFunction)
+            xyz.addEventListener('mouseleave',btnFunctionNormal)
+            xyz.addEventListener('click', btnClick)
+            
+            window.addEventListener('resize',function(){
+                document.getElementById('demo1').innerHTML= Math.random()
+            })
+
+            let p1 = 6
+            let p2 = 7
+
+            document.getElementById('myBtn2').addEventListener('click', function(){
+                sum(p1,p2)
+            })
+            function sum(a,b) {
+                document.getElementById('demo2').innerHTML = a * b
+            }
+        </script>
+    </body>
+</html>

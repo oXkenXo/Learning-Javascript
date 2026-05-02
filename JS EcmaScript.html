@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>EcmaScript</p>
+
+        <script>
+            // Arrow Function
+            const testing = () => console.log("This is for testing")
+            testing();
+
+            const multiplyby2 = n => n * 2
+            console.log(multiplyby2(2));
+
+            const multiplyxy = (x,y) => x * y
+            console.log(multiplyxy(2,3)) 
+
+            const checkAge = n => {
+                if (n >= 18){
+                    return "Buat KTP"
+                }else{
+                    return "Belajar Dulu Dek"
+                } 
+            }
+            console.log(checkAge(17))
+
+
+            //Spread Syntax
+            const array1 =["Mangga", "Apel", "Pisang", "Keju"]
+            const array2 = ["Alpukat", "Jeruk", ...array1, "Lechy"]
+            const array3 = [7,69,45,4,21]
+            const sumThreeNumbers = (a,b,c) =>{
+                return a + b + c
+            }
+            console.log(sumThreeNumbers(...array3))
+
+            const obj1 = {
+                firstName: "Windah",
+                lastName : "Basudara"
+            }
+            const obj2 = {
+                birthday: "19 Oktober 1954"
+            }
+            const obj3 ={...obj1,...obj2}
+            console.log(obj3)
+
+            //for of
+            for (const number of array3){
+                console.log(number)
+            }
+            const alphabet = 'keanzx'
+            for(const huruf of alphabet){
+                console.log(huruf)
+            }
+            const newObj = {
+                name: "Keanzx",
+                age: 19,
+                location: "Bandung" 
+            }
+            for (const key in newObj){
+                console.log(`${key} => ${newObj[key]}`)
+            }
+            for (const index in array3){
+                console.log(`${index} = ${array3[index]}`)
+            } 
+
+        </script>
+    </body>
+</html>

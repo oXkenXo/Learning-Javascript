@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .postingan-baru {
+            background-color: #f0f8ff;
+            border-left: 5px solid #007ced;
+            margin: 10px 0;
+            padding: 10px;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h2>Daftar Tugas Baru</h2>
+    
+    <input type="text" id="inputTeks" placeholder="Ketik sesuatu di sini...">
+    <button onclick="tambahElemen()">Tambah Sekarang</button>
+
+    <hr>
+    
+    <div id="wadah">
+        <div id="awal">Daftar kamu masih kosong...</div>
+    </div>
+
+    <script>
+        function tambahElemen() {
+            // 1. Ambil data dari input pengguna
+            const isiInput = document.getElementById('inputTeks').value;
+
+            // Validasi: Jika input kosong, jangan buat apa-apa
+            if (isiInput === "") {
+                alert("Isi dulu teksnya!");
+                return;
+            }
+
+            // 2. Pabrik Elemen: Buat div baru
+            const elemenBaru = document.createElement('div');
+            elemenBaru.className = "postingan-baru"; // Memberi style CSS
+
+            // 3. Sanitasi Konten: Buat teks dari isi input tadi
+            const kontenTeks = document.createTextNode(isiInput);
+
+            // 4. Rakit: Masukkan teks ke dalam div
+            elemenBaru.appendChild(kontenTeks);
+
+            // 5. Penempatan: Masukkan ke dalam "wadah"
+            const wadah = document.getElementById('wadah');
+            const referensi = document.getElementById('awal');
+            
+            // Masukkan elemen baru tepat di atas tulisan "Daftar kamu masih kosong"
+            wadah.insertBefore(elemenBaru, referensi);
+
+            // 6. Bersihkan kolom input setelah selesai
+            document.getElementById('inputTeks').value = "";
+        }
+    </script>
+</body>
+</html>

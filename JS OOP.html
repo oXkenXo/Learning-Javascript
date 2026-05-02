@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>Object Oriented Programming Part 1</p>
+    </body>
+    <script>
+        //construktor Function
+
+        function Person(name,age){
+            this.name = name
+            this.age = age
+        }
+        const person1 = new Person("Keanzx",19)
+        const person2 = new Person("Windah",20)
+        console.log(person1.name)
+        console.log(person2.name)
+
+        person1.home = "Bandung"
+        console.log(person1)
+
+        //Prototype
+        Person.prototype.pekerjaan = "Nganggur"
+        person1.pekerjaan = "Pentester"
+        console.log(person1.pekerjaan)
+        console.log(person2.pekerjaan)
+
+
+    </script>
+</html>

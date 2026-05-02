@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <div id="div1">The text above has been created dynamically</div>
+        <ul id="list">
+            <li>Coffe</li>
+            <li>Ice Cream</li>
+        </ul>
+        <p>click the button to append an item to the end of the List</p>
+        <button onclick="myFunction()">Try It!</button>
+        <script>
+            document.body.onload = addElement
+            function addElement(){
+                const newDiv = document.createElement('div')
+                const newContent = document.createTextNode('Hi there Greetings!')
+                newDiv.appendChild(newContent)
+                const currentDiv = document.getElementById('div1')
+                document.body.insertBefore(newDiv,currentDiv.nextSibling) 
+
+            }
+            function myFunction(){
+                let node = document.createElement('li')
+                let textnode = document.createTextNode('Cocacola')
+                node.appendChild(textnode)
+                document.getElementById('list').appendChild(node)
+            }
+        </script>
+    </body>
+</html>

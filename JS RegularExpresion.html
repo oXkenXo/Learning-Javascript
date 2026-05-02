@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Learning JavaScript</h2>
+        <p>Regular Expression</p>
+
+        <script>
+            // /i
+            let text = "Visit mySkill mySkill.com"
+            let a = text.search(/MySKILL/i)
+            console.log(a)
+            
+            // /g
+            let b = text.match(/mySkill/g)
+            console.log(b)
+
+            // /m
+             let c = text.match(/mySkill/m)
+            console.log(c)
+
+            //test
+            pattern = /i/
+            pattern1 = /a-zA-Z/
+            console.log(pattern.test(text))
+
+            //usecase test
+            let passwordPattern = /(?=.*[0-9])([a-zA-Z0-9!@#$]){6,20}/g
+            password = "7e0yAn6Gt"
+            console.log(passwordPattern.test(password))
+
+                        // --- Bagian 5: Mengenal Negasi (Kebalikan) ---
+            // \D = Mencari yang BUKAN angka
+            // \W = Mencari yang BUKAN karakter kata (simbol/spasi)
+            // \S = Mencari yang BUKAN spasi
+
+            let stringCampur = "A1!";
+
+            let bukanAngka = stringCampur.match(/\D/g); 
+            console.log("Bukan Angka (\\D):", bukanAngka); // ["A", "!"]
+
+            let simbolSaja = stringCampur.match(/\W/g);
+            console.log("Karakter Non-Word (\\W):", simbolSaja); // ["!"]
+
+            let bukanSpasi = "Halo Dunia".match(/\S/g);
+            console.log("Bukan Spasi (\\S):", bukanSpasi); // ["H", "a", "l", "o", "D", "u", "n", "i", "a"]
+
+
+            // --- Bagian 6: Mengenal Non-Boundary (\B) ---
+            // \B kebalikan dari \b. Ia mencari kecocokan yang BUKAN di awal/akhir kata.
+
+            let kalimatCek = "Indonesia";
+
+            // Mencari "don" yang posisinya di tengah-tengah kata (bukan di awal/akhir)
+            let cekTengah = /\Bdon\B/.test(kalimatCek);
+            console.log("Apa 'don' ada di tengah kata?:", cekTengah); // true
+
+
+            // --- Bagian 7: Karakter Khusus (NULL & Carriage Return) ---
+            // \0 = Karakter NULL
+            // \r = Carriage Return (mirip enter, tapi biasanya di sistem lama/Windows)
+
+            let dataNull = "User\0Data";
+            console.log("Cek Karakter NULL (\\0):", /\0/.test(dataNull)); // true
+
+            let textEnter = "Baris 1\rBaris 2";
+            console.log("Cek Carriage Return (\\r):", /\r/.test(textEnter)); // true
+
+
+        </script>
+    </body>
+</html>

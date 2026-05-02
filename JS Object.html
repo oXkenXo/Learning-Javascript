@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Perkenalan JavaScript</h1>
+        <p>Object</p>
+
+
+        <script>
+            const a = {
+                name : "Keanu Fibie Dimasyqi",
+                age : 19,
+            }
+            a.isMarried = true
+            console.log(a['name']) //bracket notaion
+            console.log(a['age'])
+            console.log(a) 
+            const b = {
+                name : "Windah Basudara",
+                age : 99,
+            }
+            b.isMarried = true
+            delete b.isMarried
+            console.log(b)
+
+            //short hand object
+            function makeUser(name, age) {
+                return {
+                    name,
+                    age,
+                }
+            }
+            let c = makeUser('Windah Batubara', 99)
+            console.log(c.name)
+
+            const anotherUser = {
+                name : "anonymous",
+                age : 98213
+            }
+            //in
+            key = 'age'
+            key1 = 'isMarried'
+            console.log(key in anotherUser)
+            console.log(key1 in anotherUser)
+
+            //loop
+            const user = {
+                name1 : "Kanzut",
+                age1 : 89,
+                status1 : "kaya"    
+            }
+            for(let key3 in user) {
+                console.log(key3)
+                console.log(user[key3])
+            }
+            
+
+        </script>
+    </body>
+</html>

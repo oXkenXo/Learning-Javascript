@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Learning JavaScript</h1>
+        <p>Function</p>
+
+        <script>
+            function great(){
+                console.log("Hello World!")
+            }
+            function welcome(){
+                console.log("Welcome to Learning JavaScript")
+            }
+            function callAll(){
+                great()
+                welcome()
+            }
+            callAll()
+
+            function showMassage(from,text){
+                console.log(from + ' : ' + text)
+            }
+            showMassage('Windah', 'Emang gitu Lirik nya Kocak')
+            
+            //undifined
+            showMassage('Andi')
+            
+            //default Value
+            function showMassageDefault(from,text = 'text tidak ada'){
+                console.log(from + ' : ' + text)
+            }
+            showMassageDefault("Windah","Muntah")
+            showMassageDefault("Windah")
+
+            //return value
+            function sum(a,b){
+                return a + b
+            }
+            let a = sum(1,2)
+            console.log(a)
+
+            //======================================
+
+            function checkAge(age){
+                if(age >= 18){
+                    return true
+                } else{
+                    return false
+                }
+            }
+            //======================================
+            let age = 18
+            if (checkAge(age)){
+                console.log("Segera Buat KTP")
+            }else{
+                console.log("Jangan Buat KTP")
+            }
+
+            function showJob(age){
+                if(!checkAge(age)){
+                    return
+                }
+                return "Showing the Job List"
+            }
+            let massage = showJob(age)
+            console.log(massage)
+
+
+            
+
+        </script>
+    </body>
+</html>

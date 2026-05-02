@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2> Learning JavaScript</h2>
+        <p>Array Method</p>
+
+        <script>
+            const funiture = ["Meja", "Kursi", "Lemari", "Kasur", "Kipas"]
+
+            //toString
+            console.log(funiture.toString())
+
+            //join
+            console.log(funiture.join(' ^ '))
+
+            //pop and push
+            
+            //pop
+            let fpop = funiture.pop()
+            console.log(funiture)
+            console.log(fpop)
+
+            //push
+            let fpush = funiture.push("Kaca")
+            console.log(fpush)
+            console.log(funiture)
+
+            //shift and unshift pop dan push cuman dari depan
+            
+            //shift
+            let fshift = funiture.shift()
+            console.log(fshift)
+            console.log(funiture)
+
+            //unshift
+            let fushift = funiture.unshift("Pintu")
+            console.log(fushift)
+            console.log (funiture)
+
+            //element change
+            funiture[0] = "Koper"
+            console.log(funiture)
+
+            funiture[funiture.length] = "Buku"
+            console.log(funiture)
+
+            //concat
+            let electronic = ["HP", "Mouse", "Laptop", "Charger"]
+            let barang = funiture.concat(electronic)
+            console.log(barang)
+
+            //delete
+            electronic[electronic.length + 1] = "PowerBank"
+            console.log(electronic)
+            delete electronic[5]
+            console.log(electronic) 
+
+            //splice
+            electronic.splice(2,0,"Monitor","Router")
+            console.log(electronic)
+
+            //slice
+            let test1 = funiture.slice(2,4)
+            console.log(test1)
+
+            //sort & reverse
+            console.log(funiture.concat(electronic).sort())
+            console.log(funiture.concat(electronic).sort().reverse())
+
+            //sort kondisi tertentu
+            const cars = [{type: 'BMW', year: 2006}, {type: 'Xiaomi', year: 2026}, {type: 'Toyota', year: 2015}]
+            cars.sort(function(a,b){return a.year - b.year})
+            console.log(cars)
+            
+            
+
+
+        </script>
+    </body>
+</html>

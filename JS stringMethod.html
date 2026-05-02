@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>String Method</h2>
+
+        <script>
+            let text = " We are so called \"Viking\" "
+            console.log(text.length)
+            console.log(text)
+
+            //part
+            let fruit = "Apple, Mango, Banana"
+            let part = fruit.slice(7,12)
+            
+            //part dari belakang
+            let reversePart = fruit.slice(-6)
+            
+            //subs string
+            let subs = fruit.substring(-7,12)
+            
+            //replace (sensitive)
+            let text1 = "Sekarang buka Google"
+            let rtext1 = text1.replace("Google","Valorant")
+            
+            //regex 
+            let text2 = "aku mau Muntah Muntah"
+            let rtext2 = text2.replace(/MuNTaH/i, "Belajar")
+
+            // /g (sensitive)
+            let rtext3 = text2.replace(/Muntah/g, "Tidur")
+            
+            //Upper and Lower Case
+            let utext2 = text2.toUpperCase()
+            let ltext2 = text2.toLowerCase()
+
+            //concat
+            let c1 = "Hello"
+            let c2 = "World"
+            let cc1 = c1.concat(c2)
+            let cc2 = c2.concat(" ",c1)
+
+            //trim
+            let ttext1 = "         Teks Panjang          "
+            let tttext1 = ttext1.trim()
+
+            //indexof
+            let str = "Please locate where 'locate' occurs"
+            let istr = str.indexOf("locate")
+            let ilstr = str.lastIndexOf("locate")
+
+            //includes
+            let instr = " Hello World im Keanu and im bored"
+            let instr1 = instr.includes("bored")
+            let instr2 = instr.includes("Kanjut")
+
+            //startWith
+
+            let stxt = "Windah Batubara Gacha HotWheels"
+            let stxt1 = stxt.startsWith("Windah")
+            let stxt2 = stxt.startsWith("Cendi")
+
+            
+
+            
+            
+            //console log
+            console.log(part)
+            console.log(reversePart)
+            console.log(subs)
+            console.log(rtext1)
+            console.log(rtext2)
+            console.log(rtext3)
+            console.log(utext2)
+            console.log(ltext2)
+            console.log(cc1)
+            console.log(cc2)
+            console.log(ttext1)
+            console.log(tttext1)
+            console.log(istr)
+            console.log(ilstr)
+            console.log(instr1)
+            console.log(instr2)
+            console.log(stxt1)
+            console.log(stxt2)
+            
+        </script>
+    </body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <h1>Learing JavaScript</h1>
+    <p> Looping</p>
+    
+    <script>
+        let i = 1
+        for (i ; i <= 5 ; i++){
+            console.log(`${i} dijalankan`)
+        }
+
+        let j = 1
+        while(j <= 5){
+            console.log(`${j-5} kurang segini`)
+            j++
+        }
+
+        let k = 3
+        while(k){
+            console.log(k)
+            k--
+        }
+
+        let l = 1
+        let result  = 0
+        do{
+            console.log(l + " six seven")
+            result = result + i
+            l++
+        }while(l <= 6)
+        console.log(result)
+
+        //continue
+
+        let m = 1
+        for (m ; m <= 10 ; m++){
+            if(m % 2 == 0) continue
+            console.log(m)
+        }
+
+        // For of Loop
+
+        let number = [100, 200, 300, 400, 500]
+        for (const n of number){
+            console.log(n)
+        }
+
+        let alphabhet = 'konzx'
+        for (const al of alphabhet){
+            console.log(al)
+        }
+
+        let keyVal = new Map([["a",1],["b",2],["c",3]])
+        for(const[key,value] of keyVal){
+            console.log(`key = ${key} and value = ${value}`)
+        }
+
+        
+
+        
+    </script>
+    
+    </body>
+</html>

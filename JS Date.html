@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Leaning JavaScript</h2>
+        <p>Date</p>
+        
+        <script>
+            const d = new Date(2026, 1 , 15, 17, 0 , 0)
+            console.log(d)
+
+            //new date string
+            const a = new Date("Maret 15, 2026 19:03:00");
+            console.log(a);
+
+            //milisecond
+            const b = new Date(100000000000000);
+            console.log(b)
+
+            //toUtcString dan toDateString,toISOString
+            const c = new Date()
+            console.log(c.toUTCString());
+            console.log(c.toDateString());
+            console.log(c.toISOString())
+            
+            //ISO Date
+            const f = new Date("2026-March-19")
+            console.log(f)
+            const g = new Date("2007-04-24T00:00:00Z")
+            console.log(g)
+
+            //short Date
+            const h = new Date("03/19/2006")
+            console.log(h)
+
+            //long Date
+            const i = new Date("JANUARY, 20, 2025")
+            console.log(i)
+
+            //get Time
+            console.log(c.getDate())
+            console.log(c.getDay())
+            console.log(c.getFullYear())
+            
+            //set Time
+            c.setFullYear(2026)
+            console.log(c)
+
+
+
+        </script>
+    </body>
+</html>
